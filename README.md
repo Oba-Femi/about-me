@@ -70,3 +70,4 @@ I'm also a Code Sensei at Code Ninjas, where I've taught programming to more tha
 <h2><img src="assets/icon-contact.svg" width="22" height="22" alt=""> Contact</h2>
 
 I'm looking for software and security internships, in Victoria or remote within Canada. Email [xxx](ajayiobafemi19@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/obafemi-a-4a0025362/). Happy to talk about Manifest V3 rule limits, Roblox game systems, or teaching kids to code.
+Check out my website [here](https://obafemi-porfolio.vercel.app/).
